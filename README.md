@@ -1,5 +1,3 @@
-<h1 align="center">TermiSim</h1>
-
 <p align="center">
   <img src="Intro.png" alt="TermSim" width="100%">
 </p>
