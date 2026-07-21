@@ -1,4 +1,4 @@
-<h1 align="center">TermSim</h1>
+<h1 align="center">TermiSim</h1>
 
 <p align="center">
   <img src="Intro.png" alt="TermSim" width="100%">
