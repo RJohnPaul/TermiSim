@@ -1,0 +1,39 @@
+site_name: TermSim
+site_description: A real-time simulation engine for terminal applications.
+repo_url: https://github.com/termsim/termsim
+repo_name: termsim/termsim
+
+theme:
+  name: material
+  palette:
+    - scheme: slate
+      primary: deep purple
+      accent: cyan
+  features:
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+    - search.suggest
+
+nav:
+  - Home: index.md
+  - Architecture: ARCHITECTURE.md
+  - Animation builder: builder.md
+  - API Reference:
+      - math: api/math.md
+
+plugins:
+  - search
+  - mkdocstrings:
+      handlers:
+        python:
+          options:
+            show_source: true
+            docstring_style: google
+
+markdown_extensions:
+  - admonition
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - toc:
+      permalink: true
