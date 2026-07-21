@@ -156,25 +156,25 @@ installed.
 
 ```
 termsim/
-  math/         vectors, matrix, transform, curves, spring, noise, RNG  ✅
-  utils/        object pool, spatial hash                               ✅
-  renderer/     surface, sub-cell backends, diffing terminal renderer   ✅
-  ecs/          entities, components, systems, world, scheduler         ✅
-  events/       typed event bus (input, collision, lifecycle, plugin)   ✅
-  time/         deterministic clock & fixed-timestep loop               ✅
-  physics/      rigid bodies, integration, broad/narrow phase, solver   ✅
-  collisions/   colliders, layers, triggers/sensors, detection          ✅
-  constraints/  joints, springs, ropes, chains, pendulums               ✅
-  camera/       world/screen transforms, follow, zoom, shake            ✅
-  engine/       orchestrator + ECS→renderer bridge                      ✅
-  animation/    tween/timeline engine & full easing library             ✅
-  particles/    pooled emitters & presets (fire, smoke, rain, …)        ✅
-  scene/        hierarchical scene graph over the ECS                   ✅
-  fluids/       cellular sand/water/smoke automaton                     ✅
-  lighting/     light sources, falloff, shadow approximation            ✅
-  ui/           physics-aware widgets + raw-mode keyboard input         ✅
-  plugins/      plugin registry & entry-point discovery                 ✅
-  builder/      interactive terminal animation editor (TUI)             ✅
+  math/         vectors, matrix, transform, curves, spring, noise, RNG  
+  utils/        object pool, spatial hash                               
+  renderer/     surface, sub-cell backends, diffing terminal renderer   
+  ecs/          entities, components, systems, world, scheduler         
+  events/       typed event bus (input, collision, lifecycle, plugin)   
+  time/         deterministic clock & fixed-timestep loop               
+  physics/      rigid bodies, integration, broad/narrow phase, solver   
+  collisions/   colliders, layers, triggers/sensors, detection          
+  constraints/  joints, springs, ropes, chains, pendulums               
+  camera/       world/screen transforms, follow, zoom, shake            
+  engine/       orchestrator + ECS→renderer bridge                      
+  animation/    tween/timeline engine & full easing library             
+  particles/    pooled emitters & presets (fire, smoke, rain, …)        
+  scene/        hierarchical scene graph over the ECS                   
+  fluids/       cellular sand/water/smoke automaton                     
+  lighting/     light sources, falloff, shadow approximation            
+  ui/           physics-aware widgets + raw-mode keyboard input         
+  plugins/      plugin registry & entry-point discovery                 
+  builder/      interactive terminal animation editor (TUI)             
   geometry/     shapes & geometric queries                              ◻
 examples/  tests/  docs/  benchmarks/
 ```
@@ -222,4 +222,3 @@ particle/easing presets, and render backends.
 ## License
 
 MIT — see [LICENSE](LICENSE).
-# TermiSim
