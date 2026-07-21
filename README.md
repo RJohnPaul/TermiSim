@@ -13,7 +13,6 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/termsim/termsim/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/termsim/termsim/actions/workflows/ci.yml/badge.svg"></a>
   <img alt="Python" src="https://img.shields.io/badge/python-3.11%20%7C%203.12%20%7C%203.13-blue">
   <img alt="Dependencies" src="https://img.shields.io/badge/dependencies-zero-brightgreen">
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-green"></a>
